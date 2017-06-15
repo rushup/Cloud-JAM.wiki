@@ -1,7 +1,7 @@
 ## Develop on Cloud-JAM with Visual Studio Community
 
 We can also develop on Cloud-JAM using Visual Studio Community 2017 thanks to the [VisualGDB](https://visualgdb.com/) addon.
-This addon install all the libraries and toolchain required for development on STM32 and others.
+This addon installs all the libraries and toolchains required for development on STM32 and others.
 
 #### Requirements
 
