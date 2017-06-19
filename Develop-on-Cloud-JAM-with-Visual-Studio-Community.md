@@ -25,8 +25,6 @@ This addon installs all the libraries and toolchains required for development on
 
 Select "Custom installation":
 
-![s4](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/vs-res/s4.png)
-
 ![s3](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/vs-res/s3.png)
 
 Disable android support:
