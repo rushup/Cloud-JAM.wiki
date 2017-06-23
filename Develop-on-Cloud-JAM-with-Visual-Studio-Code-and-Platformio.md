@@ -15,6 +15,7 @@ and open the downloaded folder with Visual Studio Code.
 
 Now Platformio will install the toolchain and all the libraries, it will take a while.
 
+The project has different entry points configurable in _main.h_
 
 ## 3. Update and debug options
 
