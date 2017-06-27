@@ -10,7 +10,7 @@
 
 ## 2. Dowload the example
 
-`git clone https://github.com/rushup/Cloud-JAM-Platformio`
+`git clone https://github.com/rushup/Cloud-JAM-Platformio.git`
 
 and open the downloaded folder with Visual Studio Code.
 
