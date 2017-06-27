@@ -3,6 +3,7 @@
 ## 1. Requirements
 
 * Install [Visual Studio Code](https://code.visualstudio.com/)
+* Install Python 2.7
 * Install Platformio IDE plugin
 
 ![](http://cdn.platformio.org/images/platformio-ide-vscode-pkg-installer.eb69eca2.png)
