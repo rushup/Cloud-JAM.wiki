@@ -95,7 +95,7 @@ The smartphone should ask you to open a webpage.
 
 After some seconds you should get the data on the cloud.
 
-![s5](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-started-res/getting-started-res\s5.png)
+![s5](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-started-res/s5.png)
 
 If you have some problems or your smartphone does not have NFC, you can see the URL and some other debug information on the Virtual COM.
 
@@ -107,13 +107,13 @@ If you have some problems or your smartphone does not have NFC, you can see the 
 
 4) Set the serial port settings:
 
-![s6](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-started-res/getting-started-res\s6.png)
+![s6](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-started-res/s6.png)
 
 5) Press "OK"
 
 6) Click the "RESET" button on the Cloud-JAM
 
-![s7](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-started-res/getting-started-res\s7.png)
+![s7](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-started-res/s7.png)
 
 
 
