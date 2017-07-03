@@ -135,7 +135,7 @@ The quick start guide explain also how you can program the Wi-Fi credential via 
 
 ## More examples
 
-[Mems examples](http://www.st.com/en/embedded-software/x-cube-mems1.html)
+[Mems examples](http://www.st.com/en/embedded-software/x-cube-mems1.html) with [GUI software](http://www.st.com/en/embedded-software/unicleo-gui.html)
 
 [Wifi examples](http://www.st.com/content/st_com/en/products/embedded-software/mcus-embedded-software/stm32-embedded-software/stm32cube-expansion-software/x-cube-wifi1.html)
 
