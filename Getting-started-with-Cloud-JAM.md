@@ -49,7 +49,7 @@ Download [this](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-
 
 *STM32CubeFunctionPack\_WATSON1\_F4\_V2.1.0\Projects\\Multi\Applications\MQTT_IBM\SW4STM32\STM32F401RE-Nucleo\STM32F4xx-Nucleo-MQTT_IBM*
 
-![s2](Y:\NOW\RUSHUP\JAM\2016-3020.Cloud-JAM\GITHUB\jam.wiki\getting-started-res\s2.png)
+![s2](https://raw.githubusercontent.com/wiki/rushup/cloud-jam/getting-started-res/s2.png)
 
 4) Click "Finish"
 
