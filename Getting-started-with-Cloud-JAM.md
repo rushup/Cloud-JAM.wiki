@@ -61,7 +61,9 @@ The Cloud-JAM ships the sensors from IKS01A2, but the project defaults to IKS01A
 
 7)  Click "Manage configuration"
 
-8) Select IKS01A2 and clik "Set as Active"
+8) Select IKS01A2 and click"Set as Active"
+
+9) Select IKS01A1 and click "Delete"
 
 You should get the following:
 
